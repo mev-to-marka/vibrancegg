@@ -4,7 +4,7 @@ Vibrance.gg is a portable Windows app for desktop color correction while a fulls
 
 ## Download and run
 
-1. Extract `Vibrance.gg-v0.8.4-win-x64.zip` to a regular folder.
+1. Extract `vibrancegg-release.zip` to a regular folder.
 2. Run `Vibrance.exe` from that folder. Keep the other files alongside it.
 3. Choose color settings and switch to a borderless fullscreen window. The previous desktop colors return when you switch away, pause effects or close Vibrance.
 
